@@ -33,6 +33,10 @@
 @media(max-width:560px){body{padding:10px;overflow-x:hidden}main{width:100%;max-width:calc(100vw - 20px)}.top{align-items:center}.back{font-size:12px;padding:7px 10px}.destinations{margin-bottom:9px}.tab{font-size:12px;padding:8px 11px}.spot-tabs{justify-content:flex-start;margin-bottom:8px}.spot-tabs button{font-size:11px;padding:7px 10px}.scene{border-radius:17px;aspect-ratio:4/3;margin-top:78px;overflow:visible}.caption{left:0;top:auto;bottom:calc(100% + 10px);width:100%;max-width:100%;padding:8px 10px}.weather{font-size:10px;padding:6px 8px}.yejji-shanghai{width:clamp(86px,28vw,126px);bottom:0}.traveler{width:clamp(96px,28vw,132px)}.traveler.hanwon{width:clamp(91px,26vw,124px)}.traveler.swim{scale:.74}.water-surface{top:54%;height:27%}.burger-walker{width:clamp(90px,26vw,122px);bottom:-1%}.burger-meal{width:72%;right:-4%;bottom:-1%}.runway-zone{background-position:58% center}.runway-walker{width:clamp(94px,27vw,128px);bottom:-1%}.performance-zone{background-position:58% center}.performance-audience{left:-3%;bottom:-1%;width:59%}.turtle-zone{background-position:54% center}.turtle-hanwon{width:clamp(90px,25vw,110px);bottom:-1%}.turtle-yejji{width:clamp(84px,24vw,105px);bottom:-1%}.miyako-couple{right:-2%;bottom:-2%;width:47%;height:80%}.miyako.snorkeling .miyako-couple{right:2%;bottom:13%;width:68%;height:42%}.miyako.burger-zone .miyako-couple,.miyako.runway-zone .miyako-couple,.miyako.turtle-zone .miyako-couple{right:-4%;bottom:-2%;width:48%;height:81%}.miyako.burger-zone.eating .miyako-couple{right:-7%;bottom:-1%;width:68%;height:67%}.miyako.performance-zone .miyako-couple{left:-4%;bottom:-1%;width:65%;height:52%}.memory-couple{right:-3%;bottom:-2%;width:49%;height:82%}.cherry .memory-couple{right:-5%;bottom:-2%;width:57%;height:83%}.hongcheon .memory-couple{right:-8%;bottom:-2%;width:61%;height:84%}.cityhall .memory-couple{right:-2%;bottom:-2%;width:52%;height:84%}.osaka .memory-couple{bottom:-2%;width:39%;height:85%}.osaka.castle .memory-couple{left:-3%;right:auto}.osaka.dotonbori .memory-couple{right:0;width:48%;height:78%}.cityhall{background-position:45% center}.osaka.castle{background-position:56% center}.osaka.dotonbori{background-position:58% center}.cherry{background-position:44% center}.hongcheon{background-position:39% center}.controls{gap:7px}.controls button{font-size:12px;padding:9px 12px}}
 @media(max-width:560px){.miyako.snorkeling .miyako-couple{right:8%;bottom:22%;width:58%;height:36%}.miyako.snorkeling .water-surface{top:43%;height:36%}}
 @media(prefers-reduced-motion:reduce){.yejji-shanghai,.traveler,.turtle-hanwon,.turtle-yejji,.miyako-couple,.memory-couple{transition:none}.bob,.traveler.swim,.miyako.snorkeling .bubble,.miyako.snorkeling .water-surface,.performance-zone .performance-audience,.turtle-hanwon.snap,.turtle-yejji.snap,.miyako-couple,.memory-couple{animation:none!important}}
+.new-year-card{margin:0;overflow:hidden;border-radius:24px;border:1px solid rgb(255 210 122/.3);background:#102f42;box-shadow:0 24px 60px rgb(0 0 0/.32)}
+.new-year-card figcaption{padding:clamp(14px,3vw,24px);text-align:center;background:linear-gradient(110deg,#16364a,#443844);color:var(--cream);font-size:clamp(1rem,2.6vw,1.3rem);line-height:1.55;word-break:keep-all;text-wrap:balance}
+.new-year-card img{display:block;width:100%;height:auto}
+@media(max-width:560px){.new-year-card{border-radius:17px}}
 </style>
 <body>
 <main>
@@ -45,6 +49,7 @@
     <a class="tab" id="tab-miyakojima" role="tab" aria-controls="panel-miyakojima" aria-selected="false" href="#miyakojima">🐠 9월 미야코지마</a>
     <a class="tab" id="tab-cityhall" role="tab" aria-controls="panel-cityhall" aria-selected="false" href="#cityhall">⚡ 10월 시청</a>
     <a class="tab" id="tab-osaka" role="tab" aria-controls="panel-osaka" aria-selected="false" href="#osaka">🏯 10월 오사카</a>
+    <a class="tab" id="tab-2027" role="tab" aria-controls="panel-2027" aria-selected="false" href="#2027">🌅 2027년</a>
   </nav>
   <section class="panel" id="panel-shanghai" role="tabpanel" aria-labelledby="tab-shanghai">
     <div class="scene shanghai" id="shanghai-scene" aria-label="동방명주와 황푸강 야경을 배경으로 예찌가 관광하는 2D 화면"><div class="caption"><b>Shanghai · The Bund</b><span>황푸강 너머 반짝이는 동방명주를 바라보는 저녁</span></div><div class="yejji-shanghai right bob" id="shanghai-yejji" data-outfit="winter" role="img" aria-label="아이보리 코트를 입고 상하이를 관광하는 예찌"></div><div class="flash" id="flash"></div></div>
@@ -77,9 +82,15 @@
     <div class="scene memory-scene osaka castle" id="osaka-scene" aria-label="오사카 여행 장면"><div class="caption"><b id="osaka-title">Oct · Osaka Castle Garden</b><span id="osaka-copy">연못 너머 오사카성을 천천히 바라본 고요한 오후</span></div><div class="weather" id="osaka-weather">☁ 16:10 · 정원 산책</div><div class="memory-couple" id="osaka-couple" role="img" aria-label="검정 가죽 재킷과 아이보리 원피스를 입고 오사카를 여행하는 예찌"></div></div>
     <nav class="controls" aria-label="오사카 추억 동작"><button type="button" data-osaka-action="walk">🍁 가을 산책</button><button type="button" data-osaka-action="photo">📷 오사카 한컷</button></nav><p class="status" id="osaka-status" aria-live="polite">예찌가 오사카성 연못가에서 가을 풍경을 천천히 바라봐요.</p>
   </section>
+  <section class="panel" id="panel-2027" role="tabpanel" aria-labelledby="tab-2027" hidden>
+    <figure class="new-year-card">
+      <figcaption>새해에도 우리 셋, 건강하게 웃고 좋은 추억 많이 만들자.</figcaption>
+      <img src="assets/new-year-2027-family-sunrise.png" width="1672" height="941" loading="lazy" alt="겨울 바닷가의 일출을 배경으로 한원과 예찌가 강아지를 안고 웃는 새해 가족 그림">
+    </figure>
+  </section>
 </main>
 <script>
-const destinations={shanghai:{title:'1월 상하이에서, 예찌'},bali:{title:'3월 발리에서, 예찌 & 한원'},cherry:{title:'4월 벚꽃 아래, 예찌 & 한원'},hongcheon:{title:'6월 홍천에서, 예찌 & 한원'},miyakojima:{title:'9월 미야코지마에서, 예찌 & 한원'},cityhall:{title:'10월 시청에서, 예찌 & 한원'},osaka:{title:'10월 오사카에서, 예찌'}};
+const destinations={shanghai:{title:'1월 상하이에서, 예찌'},bali:{title:'3월 발리에서, 예찌 & 한원'},cherry:{title:'4월 벚꽃 아래, 예찌 & 한원'},hongcheon:{title:'6월 홍천에서, 예찌 & 한원'},miyakojima:{title:'9월 미야코지마에서, 예찌 & 한원'},cityhall:{title:'10월 시청에서, 예찌 & 한원'},osaka:{title:'10월 오사카에서, 예찌'},'2027':{title:'2027년에도 우리 셋, 행복하게'}};
 function selectDestination(name){if(!destinations[name])name='shanghai';Object.keys(destinations).forEach(key=>{const active=key===name;document.getElementById('tab-'+key).setAttribute('aria-selected',String(active));document.getElementById('panel-'+key).hidden=!active});document.getElementById('page-title').textContent=destinations[name].title;document.title=destinations[name].title+' · Travel Log'}
 addEventListener('hashchange',()=>selectDestination(location.hash.slice(1)));selectDestination(location.hash.slice(1));
 const sy=document.getElementById('shanghai-yejji'),ss=document.getElementById('shanghai-status'),flash=document.getElementById('flash');let stimer=0,sright=false,outfit='winter';
